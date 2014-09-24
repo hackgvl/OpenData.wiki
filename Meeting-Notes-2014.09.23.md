@@ -11,3 +11,6 @@ The thought is to use Drupal 7 to store the data and to manage the REST API meth
 The expectation is that not everything will be limited to PHP or Drupal know-how. Rather, since the REST API acts as a common interface, it is expected that code for integrating with Meetup or Facebook event APIs, parsing iCal feeds, screenscraping, or building tools off the API data can be done in any language.
 
 For instance, someone could put together a Rails app to integrate to with Meetup.com and that application would be authenticated and authorized to do GET, POST, PUT, and DELETE commands for the event data.
+
+## What's Next
+Jim Ciallella is taking the lead development role. Jim will reach out to fellow Drupal and PHP folks for thoughts on Drupal modules and best practices on the REST side.
