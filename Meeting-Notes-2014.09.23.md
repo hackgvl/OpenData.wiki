@@ -1,9 +1,9 @@
-## What’s Happened
+## What Has Happened Recently
 The spreadsheet of all / [30 known Greenville area tech organizations](https://docs.google.com/spreadsheets/d/1kNJRd0rw5eU7__0Wj9ZgSFg7gDiHOIbeisGvKkWivvU/edit?usp=sharing) is complete and ready for a RESTful API.
 
 Adam suggested using the organization API data to build a tool to connect organizations looking for sponsorship (beer, coffee, pizza, etc) with organizations looking to sponsor, like Robert Half.
 
-## What Happened
+## What Happened At The Meetup
 We discussed technology for implementing a REST API for organizations and then events.
 
 The thought is to use Drupal 7 to store the data and to manage the REST API methods and authentication. Drupal’s existing admin interfaces, content management functionality, and modules should make for a much easier setup then building all of this from scratch.
