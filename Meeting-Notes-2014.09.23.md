@@ -1,7 +1,7 @@
 ## What Has Happened Recently
 The spreadsheet of all / [30 known Greenville area tech organizations](https://docs.google.com/spreadsheets/d/1kNJRd0rw5eU7__0Wj9ZgSFg7gDiHOIbeisGvKkWivvU/edit?usp=sharing) is complete and ready for a RESTful API. Thanks go to Jim Ciallella, Wryen Meek, Phil Yanov, and Ryan Heafy for helping pull the spreadsheet together.
 
-Adam suggested using the organization API data to build a tool to connect organizations looking for sponsorship (beer, coffee, pizza, etc) with organizations looking to sponsor, like Robert Half.
+Adam suggested using the organization API data to build a [tool to connect organizations looking for sponsorship (beer, coffee, pizza, etc) with organizations looking to sponsor](https://github.com/codeforgreenville/UpstateEvents/issues/8), like Robert Half.
 
 ## What Happened At The Meetup
 We discussed technology for implementing a REST API for organizations and then events.
