@@ -1,1 +1,1 @@
-Welcome to the UpstateEvents wiki!
+Meeting Notes are listed in the sidebar ->
