@@ -1,1 +1,2 @@
-Meeting Notes are listed in the sidebar ->
+###Meeting Notes
+See the Wiki "Pages" sidebar
