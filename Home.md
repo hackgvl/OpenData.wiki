@@ -1,2 +1,2 @@
 ###Meeting Notes
-See the **Wiki Pages** in the right sidebar
+See the _**Wiki Pages**_ in the right sidebar
