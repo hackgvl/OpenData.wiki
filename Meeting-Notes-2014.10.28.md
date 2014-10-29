@@ -2,7 +2,7 @@
 
 We had a bit more input on the events spreadsheet from [Whitney Williams](https://twitter.com/whitneyhacks) and [Susan Molnar](https://github.com/SuMoD123) about kid events.
 
-What Happened At This Event
+## What Happened At This Event
 
 The idea of using https://ifttt.com/ to aggregate data was mentioned.
 
