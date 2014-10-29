@@ -19,3 +19,5 @@ The idea of using https://ifttt.com/ to aggregate data was mentioned.
 [Ryan](https://github.com/rhynodesigns) is interested in looking into the Eventbrite API and possibly helping with a provider robot for those events.
 
 [Jim](https://github.com/allella) is intending to setup a Drupal 7 REST API install and import the organization data as a starting place.
+
+Let's use GitHub's issue queue on this project to keep the conversation going.
