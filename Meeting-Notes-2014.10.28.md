@@ -10,6 +10,8 @@ The idea of using https://ifttt.com/ to aggregate data was mentioned.
 
 [Holly](http://www.meetup.com/Upstate-Code-for-America/members/173347582) suggested a broader concept of how OpenUpstate and and the tech communities of the Upstate as a whole might benefit from a task force of [Ten At The Top](www.tenatthetop.com)
 
+Wryen worked with Holly and [Mary](https://github.com/maryhubbard) getting them setup with GitHub accounts to assist with research and such.
+
 ##Next Steps
 
 [Landon](http://www.meetup.com/Upstate-Code-for-America/members/14145962/) is going to get on GitHub and take a look at collecting API key values (integers or strings) for Facebook, Meetup, Eventbrite and adding a column with those keys to the organizations spreadsheet.
