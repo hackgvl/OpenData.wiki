@@ -12,7 +12,7 @@ The primary thought was to look into incremental tags or data we could add to th
 
 We recognize the current dataset of just organizations is probably not solving enough of a pain for most people to utilize it more than once. For example, it solves a problem for people who are new to town, but they would be unlikely to leverage the data on a website, but rather for personal reference.
 
-Jim contacted one of the CoWork guys about possibilities for parts of [lifeingreenville.com](lifeingreenville.com), which, while curated, is also out of date in parts.
+Jim contacted one of the CoWork guys about possibilities for parts of [lifeingreenville.com](http://www.lifeingreenville.com), which, while curated, is also out of date in parts.
 
 
 ##Meeting Notes
